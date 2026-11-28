@@ -30,6 +30,7 @@ li{font-size:14px;line-height:1.9}
 ol{margin:0;padding-inline-start:20px}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .shots img{width:100%;border-radius:12px;border:2px solid #dcc195;display:block}
+.shots img:last-child{grid-column:1/-1}
 .foot{text-align:center;font-size:12px;color:#8a7a5f;margin-top:18px}
 .foot a{color:#2f6b4f}
 </style>
@@ -47,7 +48,8 @@ ol{margin:0;padding-inline-start:20px}
   <div class="card">
     <h2>اللعبة فيها إيه؟</h2>
     <ul>
-      <li>٩ مباني تطوّرها: مزرعة، منشرة، منجم، سوق، بيوت، ثكنة، إصطبل، حداد، وسور.</li>
+      <li>القرية قدامك على الرمل: كل مبنى بيتبني قدام عينك وبيكبر لما تطوّره، والجيش واقف قدام المباني.</li>
+      <li>٩ مباني: مزرعة، منشرة، منجم، سوق، بيوت، ثكنة، إصطبل، حداد، وسور.</li>
       <li>٣ أنواع جنود: رمّاحين، رماة، وفرسان على الخيل.</li>
       <li>٦ قبائل تغلبها واحدة ورا التانية، وكل قبيلة أقوى من اللي قبلها.</li>
       <li>القبائل بتغير عليك، فالسور والجيش بيحميوا قريتك.</li>
@@ -60,9 +62,10 @@ ol{margin:0;padding-inline-start:20px}
     <h2>شكل اللعبة</h2>
     <div class="shots">
       <img src="shot-village.png" alt="القرية">
-      <img src="shot-army.png" alt="الجيش">
+      <img src="shot-building.png" alt="بناء مبنى">
       <img src="shot-map.png" alt="القبائل">
       <img src="shot-battle.png" alt="معركة">
+      <img src="shot-army.png" alt="الجيش">
     </div>
   </div>
 
@@ -86,7 +89,7 @@ ol{margin:0;padding-inline-start:20px}
     </ul>
   </div>
 
-  <p class="foot">قبيلة النخيل — النسخة ١.٠ · <a href="privacy.html">سياسة الخصوصية</a></p>
+  <p class="foot">قبيلة النخيل — النسخة ١.١ · <a href="privacy.html">سياسة الخصوصية</a></p>
 </div>
 </body>
 </html>
